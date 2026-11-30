@@ -16,7 +16,7 @@ final class EventDetailHeaderView: BaseView {
     private let backButton = UIButton()
     
     var onBackTapped: (() -> Void)?
-    
+
     override func addViews() {
         addSubview(backButton)
         addSubview(leagueImageView)
